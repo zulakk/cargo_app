@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387085165784",
+    "project_id": "cargo-app-fcd48",
+    "storage_bucket": "cargo-app-fcd48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387085165784:android:fbcf99d1a5e068608a63ad",
+        "android_client_info": {
+          "package_name": "com.example.cargo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5Dr5jkJY5sG4A2DAjXGw0Ri1r2zFN0ls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
