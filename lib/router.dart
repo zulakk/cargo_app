@@ -1,9 +1,24 @@
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
 
+import 'domain/rules.dart';
 import 'redirect.dart';
 import 'screens/auth_screen.dart';
+import 'screens/cargo_detail.dart';
 import 'screens/home_screens.dart';
 import 'state/auth_state.dart';
+import 'state/cargo_state.dart';
+
+GoRoute _home(String path) => GoRoute(
+      path: path,
+      builder: (_, _) => const HomeScreen(),
+      routes: [
+        GoRoute(
+          path: 'cargo/:track',
+          builder: (_, state) => CargoDetail(state.pathParameters['track']!),
+        ),
+      ],
+    );
 
 GoRouter createRouter(AuthState auth) => GoRouter(
       initialLocation: '/loading',
@@ -19,8 +34,12 @@ GoRouter createRouter(AuthState auth) => GoRouter(
         GoRoute(
             path: '/register',
             builder: (_, _) => const AuthScreen(register: true)),
-        GoRoute(path: '/user', builder: (_, _) => const HomeScreen('Миний ачаа')),
-        GoRoute(
-            path: '/admin', builder: (_, _) => const HomeScreen('Бүх ачаа')),
+        ShellRoute(
+          builder: (_, _, child) => ChangeNotifierProvider(
+            create: (_) => CargoState(isAdmin: auth.role == Role.admin),
+            child: child,
+          ),
+          routes: [_home('/user'), _home('/admin')],
+        ),
       ],
     );
