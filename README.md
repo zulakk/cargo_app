@@ -69,5 +69,5 @@ firebase\_core, firebase\_auth, cloud\_firestore: өгөгдөл хадгала�
 
 ## \## Бичлэг
 
-## \[Бичлэг, зураг (Google Drive)](https://drive.google.com/drive/folders/1QYnY\_YAq-I0KynC47vnt-3e3P-cnllPf)
+## [Бичлэг, зураг (Google Drive)](https://drive.google.com/drive/folders/1QYnY_YAq-I0KynC47vnt-3e3P-cnllPf)
 
